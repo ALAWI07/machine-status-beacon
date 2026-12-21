@@ -1,0 +1,18 @@
+# CCS build output
+CPU1_RAM/
+CPU1_FLASH/
+Debug/
+Release/
+*.obj
+*.out
+*.map
+*.d
+*_linkInfo.xml
+# CCS / Eclipse local files
+.launches/
+.metadata/
+.jxbrowser.userdata/
+RemoteSystemsTempFiles/
+# OS
+.DS_Store
+__pycache__/
